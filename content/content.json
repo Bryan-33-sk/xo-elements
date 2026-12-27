@@ -1,0 +1,50 @@
+{
+	"cards": [
+		{
+			"about": "Smashes enemy trick cards on all\n8 sides. Any element can break it.",
+			"art": [
+				"card_20_0.png",
+				"card_20_1.png"
+			],
+			"breaks": [
+				"TRICKS"
+			],
+			"color": "d9542b",
+			"does": "none",
+			"hits": [
+				"AROUND"
+			],
+			"id": 20.0,
+			"like": "EARTH",
+			"most": 2.0,
+			"name": "METEOR",
+			"picture": "meteor.png",
+			"rare": false
+		}
+	],
+	"files": {
+		"back_20_0.png": "6f5c3fee1236ca31ef25903c95bc70324f3c8dc211c83a34a957efc3265d629a",
+		"back_20_1.png": "9fc46a0dba573e24255fadce88403fc3f6f63f7f508ae9681ccc1b9e68ee134e",
+		"card_20_0.png": "d5257c4c7f829ba8785a39dea467f1b1a9bcc498322695451977b979ee29ad68",
+		"card_20_1.png": "51804d11606dcccfcd3b8080f77244c23b6cd2d89a267649996885517be90a91"
+	},
+	"fixes": {
+		"about": {},
+		"levels": {},
+		"pictures": {},
+		"prices": {}
+	},
+	"number": 1,
+	"skins": [
+		{
+			"art": [
+				"back_20_0.png",
+				"back_20_1.png"
+			],
+			"id": 20.0,
+			"name": "COMETS",
+			"picture": "comets.png",
+			"price": 400.0
+		}
+	]
+}
